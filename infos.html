@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infos Pratiques & Contact - Musée Elmoujahid de Béjaïa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-landmark"></i> Musée Elmoujahid
+            </a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="musee.html">Le Musée</a>
+                <a href="histoire.html">Histoire & Mémoire</a>
+                <a href="collections.html">Collections</a>
+                <a href="pedagogie.html">Pédagogie</a>
+                <a href="visite.html">Visite Virtuelle</a>
+                <a href="infos.html" class="active">Infos Pratiques</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero"
+        style="height: 40vh; background-image: url('https://placehold.co/1920x600/1a4d2e/eae5da?text=Contact');">
+        <div class="hero-content">
+            <h1>Infos Pratiques</h1>
+            <p>Horaires, Tarifs et Localisation</p>
+        </div>
+    </div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; gap: 4rem;">
+
+                <div style="flex: 1; min-width: 300px;">
+                    <div class="section-title" style="text-align: left;">
+                        <h2>Nous Contacter</h2>
+                        <div class="divider" style="margin: 0;"></div>
+                    </div>
+                    <form style="background: white; padding: 2rem; border-radius: 8px; box-shadow: var(--shadow-sm);">
+                        <div style="margin-bottom: 1rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Nom Complet</label>
+                            <input type="text"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px;">
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Email</label>
+                            <input type="email"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px;">
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Message</label>
+                            <textarea rows="5"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+
+                <div style="flex: 1; min-width: 300px;">
+                    <div class="section-title" style="text-align: left;">
+                        <h2>Horaires & Accès</h2>
+                        <div class="divider" style="margin: 0;"></div>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h3 style="color: var(--color-primary); margin-bottom: 1rem;">Heures d'ouverture</h3>
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 0.5rem 0;">Dimanche - Jeudi</td>
+                                <td style="padding: 0.5rem 0; font-weight: 600;">9h00 - 16h30</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 0.5rem 0;">Samedi</td>
+                                <td style="padding: 0.5rem 0; font-weight: 600;">10h00 - 15h00</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 0.5rem 0;">Vendredi</td>
+                                <td style="padding: 0.5rem 0; font-weight: 600;">Fermé</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h3 style="color: var(--color-primary); margin-bottom: 1rem;">Localisation</h3>
+                        <p style="margin-bottom: 1rem;">Le musée est situé au centre-ville de Béjaïa, à proximité du
+                            port.</p>
+                        <!-- Map Placeholder -->
+                        <div
+                            style="width: 100%; height: 250px; background-color: #e5e5e5; display: flex; align-items: center; justify-content: center; border-radius: 8px;">
+                            <span style="color: #888;"><i class="fas fa-map-marked-alt fa-2x"></i><br>Google Maps
+                                Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Musée Elmoujahid</h4>
+                    <p>Préserver la mémoire, éclairer l'avenir.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liens Utiles</h4>
+                    <ul>
+                        <li><a href="musee.html">Le Musée</a></li>
+                        <li><a href="collections.html">Nos Collections</a></li>
+                        <li><a href="visite.html">Visite Virtuelle</a></li>
+                        <li><a href="infos.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +213 34 XX XX XX</li>
+                        <li><i class="fas fa-envelope"></i> contact@musee-bejaia.dz</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Rue de la Liberté, Béjaïa</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Musée Elmoujahid de Béjaïa. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
